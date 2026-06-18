@@ -1,0 +1,51 @@
+{
+    "student": [
+        {
+            "name": "Gaurav singh shekhawat ",
+            "age": 18,
+            "roll no ": 18,
+            "email ": "gauravbana@gmail.com",
+            "father's name": "Krishan singh shekhawat",
+            "mother's name ": "Manju kanwar",
+            "class ": 8,
+            "grades": {
+                "maths": 99.0
+            }
+        },
+        {
+            "name": "Anay singh shekhawat",
+            "age": 17,
+            "roll no ": 1,
+            "email ": "anaysingh3333@gmail.com",
+            "father's name": "Vijendra singh shekhawat",
+            "mother's name ": "Anju kanwar",
+            "class ": 8,
+            "grades": {}
+        },
+        {
+            "name": "Kshitij sharma",
+            "age": 20,
+            "roll no ": 5,
+            "email ": "kshitijsharma12@gmail.com",
+            "grades": {
+                "maths": 44.4
+            }
+        }
+    ],
+    "Teacher": [
+        {
+            "name": "komalk",
+            "age": 22,
+            "email": "komal123@gmail.com",
+            "mob": "9950999233",
+            "father's name ": "krishan singh shekhawat",
+            "subject": "english",
+            "salary": 8992839
+        },
+        {
+            "name": "Aditya singh",
+            "subject": "maths",
+            "salary": 7000
+        }
+    ]
+}
